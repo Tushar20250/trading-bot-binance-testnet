@@ -1,0 +1,16 @@
+# Environment / secrets - NEVER commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Logs (optional - keep if you want to submit them, otherwise ignore)
+# logs/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
